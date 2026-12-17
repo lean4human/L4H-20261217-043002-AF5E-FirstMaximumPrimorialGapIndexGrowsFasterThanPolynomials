@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-043002-AF5E-FirstMaximumPrimorialGapIndexGrowsFasterThanPolynomials",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f4ce6880fe5cdc5ef1cd7401f0e5ae50473d7062f72b10bec19c1e38c68077b5",
+      "source": {
+        "revision": "67235b0cd07af2f44e9fa4170d37e0ca1c0f0e72",
+        "path": "README.md",
+        "sha256": "25a346a9b7256841b9a84d3582cd4f1c8dcd34c7662e7a81e90919a713a49691",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Some Problems on Number Theory. Printed p. 232 (PDF p. 8), equation (18) and the paragraph immediately following it, ending “can not even prove that it increases faster than polynomially.”",
+        "prior_credit": "Paul Erdős posed the growth question. On the same page he credits Lacampagne and Selfridge for the sixth-primorial computation and gives 9439 and 9461 as endpoints of a largest gap."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every natural number $d$, does there exist a natural number $K\\ge 3$ such that every natural number $k\\ge K$ satisfies\n$$r_k>k^d\\,?$$\nEquivalently, for any fixed real $C>0$ and natural number $d$, does $r_k>Ck^d$ hold for all sufficiently large $k$? The bound with degree $d+1$ implies this version once $k\\ge C$. The converse uses $C=1$.",
+          "title": "Does the first index of the largest gap between consecutive residues coprime to a primorial grow faster than every polynomial?",
+          "value": "The formal statement fixes the first occurrence of the largest internal gap and makes the eventual bound precise for every polynomial degree."
+        },
+        "zh": {
+          "statement": "对每个自然数 $d$，是否都存在自然数 $K\\ge 3$，使得每个自然数 $k\\ge K$ 都满足\n$$r_k>k^d\\,?$$\n等价地，对任意固定的实数 $C>0$ 和自然数 $d$，是否对所有充分大的 $k$ 都有 $r_k>Ck^d$？取次数 $d+1$ 的下界，并令 $k\\ge C$，即可推出这个表述。反过来，取 $C=1$ 即可。",
+          "title": "素数连乘积的既约剩余系中，最大相邻间隔首次出现的下标是否增长得比任何多项式都快？",
+          "value": "形式化固定最大内部间隔首次出现的下标，并明确每个多项式次数所对应的最终下界。"
+        }
+      }
+    }
+  }
 }
